@@ -1,4 +1,4 @@
-# AI PDF Teaching Assistant - Setup & Testing Guide
+# RAG-based-AI-Teaching-Assistant - Setup & Testing Guide
 
 ## Prerequisites
 
